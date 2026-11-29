@@ -6553,6 +6553,78 @@
       "away": "UNION BERLIN",
       "market": "Double Chance DC 1X",
       "odd": 1.44
+    },
+    {
+      "date": "2026-11-29",
+      "comp": "Super Lig",
+      "home": "Eyupspor",
+      "away": "Istanbul Basaksehir",
+      "market": "Over 1.5 Yes",
+      "odd": 1.28
+    },
+    {
+      "date": "2026-11-29",
+      "comp": "Bundesliga",
+      "home": "Freiburg",
+      "away": "LEIPZIG",
+      "market": "Over 1.5 Yes",
+      "odd": 1.37
+    },
+    {
+      "date": "2026-11-29",
+      "comp": "Super League",
+      "home": "Equity",
+      "away": "Mofa",
+      "market": "Over 1.5 Yes",
+      "odd": 1.32
+    },
+    {
+      "date": "2026-11-29",
+      "comp": "Serie A",
+      "home": "Como",
+      "away": "Juventus",
+      "market": "Over 1.5 Yes",
+      "odd": 1.37
+    },
+    {
+      "date": "2026-11-29",
+      "comp": "Premier League",
+      "home": "Brighton",
+      "away": "Newcastle",
+      "market": "Over 1.5 Yes",
+      "odd": 1.32
+    },
+    {
+      "date": "2026-11-29",
+      "comp": "Ligue 1",
+      "home": "Lyon",
+      "away": "Monaco",
+      "market": "Double Chance DC 1X",
+      "odd": 1.31
+    },
+    {
+      "date": "2026-11-29",
+      "comp": "Serie A",
+      "home": "Sassuolo",
+      "away": "Napoli",
+      "market": "Double Chance DC 1X",
+      "odd": 1.29
+    },
+    {
+      "date": "2026-11-29",
+      "comp": "Super League",
+      "home": "Red Arrows",
+      "away": "Mutondo Stars",
+      "market": "Double Chance DC 1X",
+      "odd": 1.31
+    },
+    {
+      "date": "2026-11-29",
+      "comp": "1. Lig",
+      "home": "Boluspor",
+      "away": "Esenler Erokspor",
+      "market": "Double Chance DC 1X",
+      "odd": 1.39
     }
   ],
   "league_stats": {
