@@ -6697,6 +6697,78 @@
       "away": "AL Fateh",
       "market": "Double Chance DC 1X",
       "odd": 1.28
+    },
+    {
+      "date": "2026-12-01",
+      "comp": "CONCACAF Caribbean Cup",
+      "home": "Club Sando",
+      "away": "Violette AC",
+      "market": "Over 1.5 Yes",
+      "odd": 1.31
+    },
+    {
+      "date": "2026-12-01",
+      "comp": "Copa Venezuela",
+      "home": "Deportivo Tachira",
+      "away": "Anzoategui FC",
+      "market": "Over 1.5 Yes",
+      "odd": 1.28
+    },
+    {
+      "date": "2026-12-01",
+      "comp": "CONCACAF Caribbean Cup",
+      "home": "Portmore Utd",
+      "away": "Mount Pleasant FC",
+      "market": "Over 1.5 Yes",
+      "odd": 1.32
+    },
+    {
+      "date": "2026-12-01",
+      "comp": "CONCACAF Championship, Women",
+      "home": "Canada",
+      "away": "Mexico",
+      "market": "Over 1.5 Yes",
+      "odd": 1.37
+    },
+    {
+      "date": "2026-12-01",
+      "comp": "Division Profesional",
+      "home": "Real Potosi",
+      "away": "FC Universitario de Vinto",
+      "market": "Over 1.5 Yes",
+      "odd": 1.28
+    },
+    {
+      "date": "2026-12-01",
+      "comp": "CONCACAF Caribbean Cup",
+      "home": "Portmore Utd",
+      "away": "Mount Pleasant FC",
+      "market": "Double Chance DC 1X",
+      "odd": 1.47
+    },
+    {
+      "date": "2026-12-01",
+      "comp": "CONCACAF Caribbean Cup",
+      "home": "Portmore Utd",
+      "away": "Mount Pleasant FC",
+      "market": "Double Chance DC X2",
+      "odd": 1.39
+    },
+    {
+      "date": "2026-12-01",
+      "comp": "CONCACAF Championship, Women",
+      "home": "Canada",
+      "away": "Mexico",
+      "market": "Double Chance DC 1X",
+      "odd": 1.47
+    },
+    {
+      "date": "2026-12-01",
+      "comp": "Liga DIMAYOR",
+      "home": "Bucaramanga",
+      "away": "AD Cali",
+      "market": "Double Chance DC X2",
+      "odd": 1.48
     }
   ],
   "league_stats": {
