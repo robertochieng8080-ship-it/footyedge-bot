@@ -6769,6 +6769,78 @@
       "away": "AD Cali",
       "market": "Double Chance DC X2",
       "odd": 1.48
+    },
+    {
+      "date": "2026-12-03",
+      "comp": "AFC Champions League Two",
+      "home": "Machida Z",
+      "away": "Tampines Rovers FC",
+      "market": "Over 1.5 Yes",
+      "odd": 1.25
+    },
+    {
+      "date": "2026-12-03",
+      "comp": "Saudi Pro League",
+      "home": "Al Hilal SFC",
+      "away": "Al Draih",
+      "market": "Over 1.5 Yes",
+      "odd": 1.25
+    },
+    {
+      "date": "2026-12-03",
+      "comp": "AFC Champions League Two",
+      "home": "Phnom Penh",
+      "away": "Gangwon",
+      "market": "Over 1.5 Yes",
+      "odd": 1.3
+    },
+    {
+      "date": "2026-12-03",
+      "comp": "Elite One",
+      "home": "Canon Sportif",
+      "away": "Aigle Royal Du Moungo",
+      "market": "Over 1.5 Yes",
+      "odd": 1.32
+    },
+    {
+      "date": "2026-12-03",
+      "comp": "Stars League",
+      "home": "Al Ahli Doha SC",
+      "away": "Al Sadd SC",
+      "market": "Over 1.5 Yes",
+      "odd": 1.24
+    },
+    {
+      "date": "2026-12-03",
+      "comp": "Premier League",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "market": "Double Chance DC 1X",
+      "odd": 1.38
+    },
+    {
+      "date": "2026-12-03",
+      "comp": "AFC Champions League Two",
+      "home": "Kitchee",
+      "away": "Kuching City FC",
+      "market": "Double Chance DC 1X",
+      "odd": 1.43
+    },
+    {
+      "date": "2026-12-03",
+      "comp": "Copa del Rey",
+      "home": "Amorebieta",
+      "away": "Osasuna",
+      "market": "Double Chance DC 1X",
+      "odd": 1.34
+    },
+    {
+      "date": "2026-12-03",
+      "comp": "Copa del Rey",
+      "home": "Real Avila",
+      "away": "Getafe",
+      "market": "Double Chance DC 1X",
+      "odd": 1.25
     }
   ],
   "league_stats": {
