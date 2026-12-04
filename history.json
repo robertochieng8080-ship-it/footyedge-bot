@@ -6841,6 +6841,78 @@
       "away": "Getafe",
       "market": "Double Chance DC 1X",
       "odd": 1.25
+    },
+    {
+      "date": "2026-12-04",
+      "comp": "Liga Alef",
+      "home": "AS Nordia Jerusalem",
+      "away": "Maccabi Yavne",
+      "market": "Over 1.5 Yes",
+      "odd": 1.4
+    },
+    {
+      "date": "2026-12-04",
+      "comp": "Ligue 1",
+      "home": "Toulouse",
+      "away": "PSG",
+      "market": "Over 1.5 Yes",
+      "odd": 1.21
+    },
+    {
+      "date": "2026-12-04",
+      "comp": "Super League",
+      "home": "Dewa United",
+      "away": "Madura United",
+      "market": "Over 1.5 Yes",
+      "odd": 1.27
+    },
+    {
+      "date": "2026-12-04",
+      "comp": "1. Liga",
+      "home": "Pardubice",
+      "away": "Slavia Prague",
+      "market": "Over 1.5 Yes",
+      "odd": 1.32
+    },
+    {
+      "date": "2026-12-04",
+      "comp": "Bundesliga",
+      "home": "Bayern Munich",
+      "away": "Paderborn",
+      "market": "Over 1.5 Yes",
+      "odd": 1.33
+    },
+    {
+      "date": "2026-12-04",
+      "comp": "Premier League",
+      "home": "FC Shakhtar Donetsk",
+      "away": "FC Kryvbas Kriviy Rih",
+      "market": "Double Chance DC 1X",
+      "odd": 1.42
+    },
+    {
+      "date": "2026-12-04",
+      "comp": "J1 League",
+      "home": "Tokyo",
+      "away": "Kawasaki Frontale",
+      "market": "Double Chance DC 1X",
+      "odd": 1.33
+    },
+    {
+      "date": "2026-12-04",
+      "comp": "Stars League",
+      "home": "AL Karma",
+      "away": "AL Julan",
+      "market": "Double Chance DC 1X",
+      "odd": 1.29
+    },
+    {
+      "date": "2026-12-04",
+      "comp": "Int. Friendly Games W",
+      "home": "Tanzania",
+      "away": "Kenya",
+      "market": "Double Chance DC 1X",
+      "odd": 1.44
     }
   ],
   "league_stats": {
