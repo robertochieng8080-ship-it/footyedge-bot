@@ -6985,6 +6985,78 @@
       "away": "Como",
       "market": "Double Chance DC 1X",
       "odd": 1.42
+    },
+    {
+      "date": "2026-12-06",
+      "comp": "Premier League",
+      "home": "Everton",
+      "away": "Fulham",
+      "market": "Over 1.5 Yes",
+      "odd": 1.29
+    },
+    {
+      "date": "2026-12-06",
+      "comp": "Premier League",
+      "home": "Tottenham",
+      "away": "Arsenal",
+      "market": "Over 1.5 Yes",
+      "odd": 1.29
+    },
+    {
+      "date": "2026-12-06",
+      "comp": "Serie A",
+      "home": "Lazio",
+      "away": "Atalanta BC",
+      "market": "Over 1.5 Yes",
+      "odd": 1.27
+    },
+    {
+      "date": "2026-12-06",
+      "comp": "Premier League",
+      "home": "Newcastle",
+      "away": "Sunderland",
+      "market": "Over 1.5 Yes",
+      "odd": 1.41
+    },
+    {
+      "date": "2026-12-06",
+      "comp": "Premier League",
+      "home": "Nairobi United FC",
+      "away": "Ulinzi Stars",
+      "market": "Over 1.5 Yes",
+      "odd": 1.4
+    },
+    {
+      "date": "2026-12-06",
+      "comp": "FA Cup",
+      "home": "Fylde",
+      "away": "Luton",
+      "market": "Double Chance DC 1X",
+      "odd": 1.42
+    },
+    {
+      "date": "2026-12-06",
+      "comp": "Premier League",
+      "home": "Everton",
+      "away": "Fulham",
+      "market": "Double Chance DC 1X",
+      "odd": 1.28
+    },
+    {
+      "date": "2026-12-06",
+      "comp": "Super League",
+      "home": "Johor Darul Ta'zim",
+      "away": "Kuala Lumpur",
+      "market": "Double Chance DC 1X",
+      "odd": 1.39
+    },
+    {
+      "date": "2026-12-06",
+      "comp": "Premier League",
+      "home": "Kakamega Homeboyz",
+      "away": "Migori Youth FC",
+      "market": "Double Chance DC 1X",
+      "odd": 1.4
     }
   ],
   "league_stats": {
