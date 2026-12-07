@@ -7057,6 +7057,78 @@
       "away": "Migori Youth FC",
       "market": "Double Chance DC 1X",
       "odd": 1.4
+    },
+    {
+      "date": "2026-12-07",
+      "comp": "Premier League",
+      "home": "Bnei Sakhnin FC",
+      "away": "Hapoel Tel Aviv FC",
+      "market": "Over 1.5 Yes",
+      "odd": 1.2
+    },
+    {
+      "date": "2026-12-07",
+      "comp": "AFC Champions League Elite",
+      "home": "Pakhtakor",
+      "away": "Tractor Sport Club",
+      "market": "Over 1.5 Yes",
+      "odd": 1.35
+    },
+    {
+      "date": "2026-12-07",
+      "comp": "Superliga",
+      "home": "FC Dinamo Bucuresti 1948",
+      "away": "ASC Otelul Galati",
+      "market": "Over 1.5 Yes",
+      "odd": 1.27
+    },
+    {
+      "date": "2026-12-07",
+      "comp": "Eerste Divisie",
+      "home": "Jong AZ Alkmaar",
+      "away": "TOP Oss",
+      "market": "Over 1.5 Yes",
+      "odd": 1.37
+    },
+    {
+      "date": "2026-12-07",
+      "comp": "AFC Champions League Elite",
+      "home": "Al Sadd SC",
+      "away": "Air Force Club",
+      "market": "Over 1.5 Yes",
+      "odd": 1.44
+    },
+    {
+      "date": "2026-12-07",
+      "comp": "Premier League",
+      "home": "Safa",
+      "away": "Neftchi Baku PFC",
+      "market": "Double Chance DC 1X",
+      "odd": 1.33
+    },
+    {
+      "date": "2026-12-07",
+      "comp": "National League South",
+      "home": "Chelmsford",
+      "away": "Hemel Hempstead",
+      "market": "Double Chance DC 1X",
+      "odd": 1.33
+    },
+    {
+      "date": "2026-12-07",
+      "comp": "Primera Federacion",
+      "home": "Zaragoza",
+      "away": "Aguilas FC",
+      "market": "Double Chance DC 1X",
+      "odd": 1.28
+    },
+    {
+      "date": "2026-12-07",
+      "comp": "Premier League",
+      "home": "Bnei Sakhnin FC",
+      "away": "Hapoel Tel Aviv FC",
+      "market": "Double Chance DC 1X",
+      "odd": 1.45
     }
   ],
   "league_stats": {
