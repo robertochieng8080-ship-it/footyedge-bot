@@ -7129,6 +7129,78 @@
       "away": "Hapoel Tel Aviv FC",
       "market": "Double Chance DC 1X",
       "odd": 1.45
+    },
+    {
+      "date": "2026-12-08",
+      "comp": "UEFA Champions League",
+      "home": "Aston Villa",
+      "away": "PSG",
+      "market": "Over 1.5 Yes",
+      "odd": 1.34
+    },
+    {
+      "date": "2026-12-08",
+      "comp": "Premiership",
+      "home": "Larne FC",
+      "away": "Dungannon Swifts",
+      "market": "Over 1.5 Yes",
+      "odd": 1.26
+    },
+    {
+      "date": "2026-12-08",
+      "comp": "Division 1",
+      "home": "Al-Najma",
+      "away": "Al-Adalah",
+      "market": "Over 1.5 Yes",
+      "odd": 1.35
+    },
+    {
+      "date": "2026-12-08",
+      "comp": "AFC Champions League Elite",
+      "home": "Al-Ahli Saudi FC",
+      "away": "Shabab Al Ahli Dubai",
+      "market": "Over 1.5 Yes",
+      "odd": 1.29
+    },
+    {
+      "date": "2026-12-08",
+      "comp": "Championship",
+      "home": "Wrexham",
+      "away": "Charlton",
+      "market": "Over 1.5 Yes",
+      "odd": 1.33
+    },
+    {
+      "date": "2026-12-08",
+      "comp": "UEFA Champions League",
+      "home": "Aston Villa",
+      "away": "PSG",
+      "market": "Double Chance DC 1X",
+      "odd": 1.41
+    },
+    {
+      "date": "2026-12-08",
+      "comp": "AFC Champions League Elite",
+      "home": "Al-Gharafa SC",
+      "away": "Al-Nassr FC",
+      "market": "Double Chance DC 1X",
+      "odd": 1.33
+    },
+    {
+      "date": "2026-12-08",
+      "comp": "EFL Trophy",
+      "home": "Accrington",
+      "away": "Tranmere",
+      "market": "Double Chance DC 1X",
+      "odd": 1.39
+    },
+    {
+      "date": "2026-12-08",
+      "comp": "EFL Trophy",
+      "home": "Stockport County FC",
+      "away": "Port Vale",
+      "market": "Double Chance DC 1X",
+      "odd": 1.47
     }
   ],
   "league_stats": {
