@@ -7201,6 +7201,78 @@
       "away": "Port Vale",
       "market": "Double Chance DC 1X",
       "odd": 1.47
+    },
+    {
+      "date": "2026-12-09",
+      "comp": "Premier League",
+      "home": "Future FC",
+      "away": "El Qanah FC",
+      "market": "Over 1.5 Yes",
+      "odd": 1.37
+    },
+    {
+      "date": "2026-12-09",
+      "comp": "UEFA Champions League",
+      "home": "Arsenal",
+      "away": "Real Madrid",
+      "market": "Over 1.5 Yes",
+      "odd": 1.24
+    },
+    {
+      "date": "2026-12-09",
+      "comp": "Premier League",
+      "home": "Gasogi United",
+      "away": "Rayon Sports FC",
+      "market": "Over 1.5 Yes",
+      "odd": 1.37
+    },
+    {
+      "date": "2026-12-09",
+      "comp": "UEFA Champions League",
+      "home": "Stuttgart",
+      "away": "Lille",
+      "market": "Over 1.5 Yes",
+      "odd": 1.3
+    },
+    {
+      "date": "2026-12-09",
+      "comp": "LaLiga 2",
+      "home": "CD Castellon",
+      "away": "Eibar",
+      "market": "Over 1.5 Yes",
+      "odd": 1.31
+    },
+    {
+      "date": "2026-12-09",
+      "comp": "LaLiga 2",
+      "home": "Andorra",
+      "away": "Mallorca",
+      "market": "Double Chance DC 1X",
+      "odd": 1.39
+    },
+    {
+      "date": "2026-12-09",
+      "comp": "Serie B",
+      "home": "SS Arezzo",
+      "away": "Cesena FC",
+      "market": "Double Chance DC 1X",
+      "odd": 1.4
+    },
+    {
+      "date": "2026-12-09",
+      "comp": "Serie B",
+      "home": "Palermo FC",
+      "away": "Cremonese",
+      "market": "Double Chance DC 1X",
+      "odd": 1.46
+    },
+    {
+      "date": "2026-12-09",
+      "comp": "Championship",
+      "home": "Lincoln City",
+      "away": "Stoke",
+      "market": "Double Chance DC 1X",
+      "odd": 1.32
     }
   ],
   "league_stats": {
