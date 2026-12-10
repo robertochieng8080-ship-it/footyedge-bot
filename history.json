@@ -7273,6 +7273,78 @@
       "away": "Stoke",
       "market": "Double Chance DC 1X",
       "odd": 1.32
+    },
+    {
+      "date": "2026-12-10",
+      "comp": "Ligue 3",
+      "home": "US Orleans",
+      "away": "Caen",
+      "market": "Over 1.5 Yes",
+      "odd": 1.33
+    },
+    {
+      "date": "2026-12-10",
+      "comp": "UEFA Conference League",
+      "home": "Mjallby AIF",
+      "away": "Pafos",
+      "market": "Over 1.5 Yes",
+      "odd": 1.25
+    },
+    {
+      "date": "2026-12-10",
+      "comp": "UEFA Europa League",
+      "home": "Lech Poznan",
+      "away": "Ferencvaros",
+      "market": "Over 1.5 Yes",
+      "odd": 1.27
+    },
+    {
+      "date": "2026-12-10",
+      "comp": "UEFA Europa League",
+      "home": "Bournemouth",
+      "away": "Viktoria Plzen",
+      "market": "Over 1.5 Yes",
+      "odd": 1.36
+    },
+    {
+      "date": "2026-12-10",
+      "comp": "Copa Chile",
+      "home": "U. de Chile",
+      "away": "Coquimbo U.",
+      "market": "Over 1.5 Yes",
+      "odd": 1.43
+    },
+    {
+      "date": "2026-12-10",
+      "comp": "UEFA Europa League",
+      "home": "AC Milan",
+      "away": "Sunderland",
+      "market": "Double Chance DC 1X",
+      "odd": 1.36
+    },
+    {
+      "date": "2026-12-10",
+      "comp": "UEFA Europa League",
+      "home": "Real Sociedad",
+      "away": "SCU Torreense",
+      "market": "Double Chance DC 1X",
+      "odd": 1.39
+    },
+    {
+      "date": "2026-12-10",
+      "comp": "UEFA Conference League",
+      "home": "KF Egnatia Rrogozhine",
+      "away": "Kauno Zalgiris",
+      "market": "Double Chance DC X2",
+      "odd": 1.41
+    },
+    {
+      "date": "2026-12-10",
+      "comp": "Ligue 1",
+      "home": "MC Alger",
+      "away": "ES Setif",
+      "market": "Double Chance DC X2",
+      "odd": 1.38
     }
   ],
   "league_stats": {
