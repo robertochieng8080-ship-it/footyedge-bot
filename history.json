@@ -7417,6 +7417,78 @@
       "away": "FC Aarau",
       "market": "Double Chance DC 1X",
       "odd": 1.34
+    },
+    {
+      "date": "2026-12-12",
+      "comp": "LigaPro Primera A",
+      "home": "Orense SC",
+      "away": "Manta FC",
+      "market": "Over 1.5 Yes",
+      "odd": 1.39
+    },
+    {
+      "date": "2026-12-12",
+      "comp": "Liga Nacional",
+      "home": "Municipal",
+      "away": "Deportivo Mixco",
+      "market": "Over 1.5 Yes",
+      "odd": 1.31
+    },
+    {
+      "date": "2026-12-12",
+      "comp": "Botola Pro D1",
+      "home": "Difaa Hassani",
+      "away": "Husa Hassania",
+      "market": "Over 1.5 Yes",
+      "odd": 1.37
+    },
+    {
+      "date": "2026-12-12",
+      "comp": "Serie A",
+      "home": "Como",
+      "away": "Bologna",
+      "market": "Over 1.5 Yes",
+      "odd": 1.27
+    },
+    {
+      "date": "2026-12-12",
+      "comp": "Primera Division",
+      "home": "Luis Angel Firpo",
+      "away": "Inter Santa Tecla",
+      "market": "Over 1.5 Yes",
+      "odd": 1.35
+    },
+    {
+      "date": "2026-12-12",
+      "comp": "LigaPro Primera A",
+      "home": "Orense SC",
+      "away": "Manta FC",
+      "market": "Double Chance DC 1X",
+      "odd": 1.41
+    },
+    {
+      "date": "2026-12-12",
+      "comp": "Primera Divisio",
+      "home": "Sporting Club DE Escaldes",
+      "away": "Atletic Club d'Escaldes",
+      "market": "Double Chance DC 1X",
+      "odd": 1.43
+    },
+    {
+      "date": "2026-12-12",
+      "comp": "Super League, Women",
+      "home": "Anderlecht W",
+      "away": "Gent W",
+      "market": "Double Chance DC 1X",
+      "odd": 1.34
+    },
+    {
+      "date": "2026-12-12",
+      "comp": "Liga Nacional",
+      "home": "Municipal",
+      "away": "Deportivo Mixco",
+      "market": "Double Chance DC 1X",
+      "odd": 1.42
     }
   ],
   "league_stats": {
