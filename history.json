@@ -7561,6 +7561,78 @@
       "away": "Estrela Amadora",
       "market": "Double Chance DC 1X",
       "odd": 1.46
+    },
+    {
+      "date": "2026-12-14",
+      "comp": "U21 Premier League 2",
+      "home": "DERBY COUNTY RESERVE",
+      "away": "Fulham Reserves",
+      "market": "Over 1.5 Yes",
+      "odd": 1.28
+    },
+    {
+      "date": "2026-12-14",
+      "comp": "U21 Premier League 2",
+      "home": "Crystal Palace Reserve",
+      "away": "Burnley",
+      "market": "Over 1.5 Yes",
+      "odd": 1.35
+    },
+    {
+      "date": "2026-12-14",
+      "comp": "Serie C, Group C",
+      "home": "Barletta Calcio",
+      "away": "ASD Sorrento 1945",
+      "market": "Over 1.5 Yes",
+      "odd": 1.38
+    },
+    {
+      "date": "2026-12-14",
+      "comp": "Premier League",
+      "home": "Hull City",
+      "away": "Tottenham",
+      "market": "Over 1.5 Yes",
+      "odd": 1.35
+    },
+    {
+      "date": "2026-12-14",
+      "comp": "Liga MX, Women",
+      "home": "Club America Women",
+      "away": "Pumas Unam Women",
+      "market": "Over 1.5 Yes",
+      "odd": 1.33
+    },
+    {
+      "date": "2026-12-14",
+      "comp": "Serie C, Group C",
+      "home": "Barletta Calcio",
+      "away": "ASD Sorrento 1945",
+      "market": "Double Chance DC 1X",
+      "odd": 1.41
+    },
+    {
+      "date": "2026-12-14",
+      "comp": "Eerste Divisie",
+      "home": "FC Volendam",
+      "away": "FC Eindhoven",
+      "market": "Double Chance DC X2",
+      "odd": 1.44
+    },
+    {
+      "date": "2026-12-14",
+      "comp": "Liga MX, Women",
+      "home": "Club America Women",
+      "away": "Pumas Unam Women",
+      "market": "Double Chance DC X2",
+      "odd": 1.45
+    },
+    {
+      "date": "2026-12-14",
+      "comp": "Premier League",
+      "home": "Hull City",
+      "away": "Tottenham",
+      "market": "Double Chance DC 1X",
+      "odd": 1.27
     }
   ],
   "league_stats": {
