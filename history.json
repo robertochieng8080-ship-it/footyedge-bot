@@ -7633,6 +7633,78 @@
       "away": "Tottenham",
       "market": "Double Chance DC 1X",
       "odd": 1.27
+    },
+    {
+      "date": "2026-12-16",
+      "comp": "ASEAN Club Championship",
+      "home": "Manila Digger FC",
+      "away": "Buriram United",
+      "market": "Over 1.5 Yes",
+      "odd": 1.31
+    },
+    {
+      "date": "2026-12-16",
+      "comp": "Indian Super League",
+      "home": "Chennaiyin FC",
+      "away": "Inter Kashi FC",
+      "market": "Over 1.5 Yes",
+      "odd": 1.28
+    },
+    {
+      "date": "2026-12-16",
+      "comp": "EFL Cup",
+      "home": "Crystal Palace",
+      "away": "Sunderland",
+      "market": "Over 1.5 Yes",
+      "odd": 1.35
+    },
+    {
+      "date": "2026-12-16",
+      "comp": "Copa del Rey",
+      "home": "Girona",
+      "away": "Alaves",
+      "market": "Over 1.5 Yes",
+      "odd": 1.32
+    },
+    {
+      "date": "2026-12-16",
+      "comp": "Premier League",
+      "home": "Muranga Seal",
+      "away": "Kakamega Homeboyz",
+      "market": "Over 1.5 Yes",
+      "odd": 1.33
+    },
+    {
+      "date": "2026-12-16",
+      "comp": "Taca de Portugal",
+      "home": "Sporting",
+      "away": "Atletico CP",
+      "market": "Double Chance DC 1X",
+      "odd": 1.27
+    },
+    {
+      "date": "2026-12-16",
+      "comp": "J1 League",
+      "home": "Gamba Osaka",
+      "away": "Kashiwa",
+      "market": "Double Chance DC 1X",
+      "odd": 1.37
+    },
+    {
+      "date": "2026-12-16",
+      "comp": "Super League",
+      "home": "Naivas",
+      "away": "City Stars",
+      "market": "Double Chance DC 1X",
+      "odd": 1.43
+    },
+    {
+      "date": "2026-12-16",
+      "comp": "EFL Cup",
+      "home": "Liverpool",
+      "away": "Bournemouth",
+      "market": "Double Chance DC 1X",
+      "odd": 1.45
     }
   ],
   "league_stats": {
