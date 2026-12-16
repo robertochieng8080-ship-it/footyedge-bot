@@ -7705,6 +7705,78 @@
       "away": "Bournemouth",
       "market": "Double Chance DC 1X",
       "odd": 1.45
+    },
+    {
+      "date": "2026-12-16",
+      "comp": "Saudi Pro League",
+      "home": "Al-Fateh SC",
+      "away": "Al-Kholood",
+      "market": "Over 1.5 Yes",
+      "odd": 1.34
+    },
+    {
+      "date": "2026-12-16",
+      "comp": "Ekstraklasa",
+      "home": "Jagiellonia Bialystok",
+      "away": "Pogon Szczecin",
+      "market": "Over 1.5 Yes",
+      "odd": 1.34
+    },
+    {
+      "date": "2026-12-16",
+      "comp": "Girabola",
+      "home": "Wiliete SC",
+      "away": "GD Interclube",
+      "market": "Over 1.5 Yes",
+      "odd": 1.27
+    },
+    {
+      "date": "2026-12-16",
+      "comp": "Premier League",
+      "home": "Al Masry Club",
+      "away": "Ghazl El Mahallah",
+      "market": "Over 1.5 Yes",
+      "odd": 1.25
+    },
+    {
+      "date": "2026-12-16",
+      "comp": "Copa del Rey",
+      "home": "Girona",
+      "away": "Alaves",
+      "market": "Over 1.5 Yes",
+      "odd": 1.34
+    },
+    {
+      "date": "2026-12-16",
+      "comp": "Copa del Rey",
+      "home": "Sant Andreu",
+      "away": "Valencia",
+      "market": "Double Chance DC 1X",
+      "odd": 1.43
+    },
+    {
+      "date": "2026-12-16",
+      "comp": "Premier League",
+      "home": "Portmore Utd",
+      "away": "Dunbeholden FC",
+      "market": "Double Chance DC 1X",
+      "odd": 1.39
+    },
+    {
+      "date": "2026-12-16",
+      "comp": "KNVB beker",
+      "home": "GVVV Veenendaal",
+      "away": "Feyenoord",
+      "market": "Double Chance DC 1X",
+      "odd": 1.37
+    },
+    {
+      "date": "2026-12-16",
+      "comp": "Taca de Portugal",
+      "home": "Maritimo Madeira",
+      "away": "Lusitania FC Lourosa",
+      "market": "Double Chance DC 1X",
+      "odd": 1.33
     }
   ],
   "league_stats": {
