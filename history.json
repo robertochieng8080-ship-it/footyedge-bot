@@ -7777,6 +7777,78 @@
       "away": "Lusitania FC Lourosa",
       "market": "Double Chance DC 1X",
       "odd": 1.33
+    },
+    {
+      "date": "2026-12-17",
+      "comp": "First Division",
+      "home": "Zaqatala FK",
+      "away": "FK Karvan Yevlakh",
+      "market": "Over 1.5 Yes",
+      "odd": 1.37
+    },
+    {
+      "date": "2026-12-17",
+      "comp": "Premier League",
+      "home": "Sabah Masazir",
+      "away": "Sumgayit FK",
+      "market": "Over 1.5 Yes",
+      "odd": 1.34
+    },
+    {
+      "date": "2026-12-17",
+      "comp": "UEFA Conference League",
+      "home": "CS Universitatea Craiova",
+      "away": "FC Copenhagen",
+      "market": "Over 1.5 Yes",
+      "odd": 1.24
+    },
+    {
+      "date": "2026-12-17",
+      "comp": "UEFA Conference League",
+      "home": "FC Nordsjaelland",
+      "away": "Kuopion Palloseura",
+      "market": "Over 1.5 Yes",
+      "odd": 1.35
+    },
+    {
+      "date": "2026-12-17",
+      "comp": "UEFA Conference League",
+      "home": "KAA Gent",
+      "away": "SK Brann",
+      "market": "Over 1.5 Yes",
+      "odd": 1.28
+    },
+    {
+      "date": "2026-12-17",
+      "comp": "UEFA Conference League",
+      "home": "Monaco",
+      "away": "Lincoln Red Imps",
+      "market": "Double Chance DC 1X",
+      "odd": 1.4
+    },
+    {
+      "date": "2026-12-17",
+      "comp": "EFL Cup",
+      "home": "Fleetwood",
+      "away": "Everton",
+      "market": "Double Chance DC 1X",
+      "odd": 1.38
+    },
+    {
+      "date": "2026-12-17",
+      "comp": "First Division",
+      "home": "Zaqatala FK",
+      "away": "FK Karvan Yevlakh",
+      "market": "Double Chance DC 1X",
+      "odd": 1.29
+    },
+    {
+      "date": "2026-12-17",
+      "comp": "UEFA Conference League",
+      "home": "Panathinaikos",
+      "away": "Brighton",
+      "market": "Double Chance DC 1X",
+      "odd": 1.32
     }
   ],
   "league_stats": {
