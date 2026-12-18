@@ -7849,6 +7849,78 @@
       "away": "Brighton",
       "market": "Double Chance DC 1X",
       "odd": 1.32
+    },
+    {
+      "date": "2026-12-18",
+      "comp": "Super Lig",
+      "home": "Kasimpasa Istanbul",
+      "away": "Fenerbahce",
+      "market": "Over 1.5 Yes",
+      "odd": 1.35
+    },
+    {
+      "date": "2026-12-18",
+      "comp": "Championship",
+      "home": "Semen Padang",
+      "away": "Ciamis",
+      "market": "Over 1.5 Yes",
+      "odd": 1.34
+    },
+    {
+      "date": "2026-12-18",
+      "comp": "Jordan Cup",
+      "home": "AL Salt",
+      "away": "AL Faisaly (Jor)",
+      "market": "Over 1.5 Yes",
+      "odd": 1.25
+    },
+    {
+      "date": "2026-12-18",
+      "comp": "Coupe de France",
+      "home": "FC Versailles 78",
+      "away": "Nantes",
+      "market": "Over 1.5 Yes",
+      "odd": 1.23
+    },
+    {
+      "date": "2026-12-18",
+      "comp": "CAF Champions League",
+      "home": "Pyramids FC",
+      "away": "AL Hilal",
+      "market": "Over 1.5 Yes",
+      "odd": 1.3
+    },
+    {
+      "date": "2026-12-18",
+      "comp": "Coupe de France",
+      "home": "S. Bordelais",
+      "away": "Lorient",
+      "market": "Double Chance DC 1X",
+      "odd": 1.36
+    },
+    {
+      "date": "2026-12-18",
+      "comp": "1. Lig",
+      "home": "Bursaspor",
+      "away": "Umraniyespor",
+      "market": "Double Chance DC 1X",
+      "odd": 1.42
+    },
+    {
+      "date": "2026-12-18",
+      "comp": "Coupe de France",
+      "home": "FC Versailles 78",
+      "away": "Nantes",
+      "market": "Double Chance DC 1X",
+      "odd": 1.36
+    },
+    {
+      "date": "2026-12-18",
+      "comp": "Jordan Cup",
+      "home": "AL Salt",
+      "away": "AL Faisaly (Jor)",
+      "market": "Double Chance DC 1X",
+      "odd": 1.34
     }
   ],
   "league_stats": {
