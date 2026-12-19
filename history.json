@@ -7921,6 +7921,78 @@
       "away": "AL Faisaly (Jor)",
       "market": "Double Chance DC 1X",
       "odd": 1.34
+    },
+    {
+      "date": "2026-12-19",
+      "comp": "Super Lig",
+      "home": "Konyaspor",
+      "away": "Eyupspor",
+      "market": "Over 1.5 Yes",
+      "odd": 1.32
+    },
+    {
+      "date": "2026-12-19",
+      "comp": "Coupe de France",
+      "home": "La St Pierre de Milizac",
+      "away": "PSG",
+      "market": "Over 1.5 Yes",
+      "odd": 1.38
+    },
+    {
+      "date": "2026-12-19",
+      "comp": "Jordan Cup",
+      "home": "Al Wehdat",
+      "away": "Ittihad AL Ramtha",
+      "market": "Over 1.5 Yes",
+      "odd": 1.37
+    },
+    {
+      "date": "2026-12-19",
+      "comp": "Thai League 1",
+      "home": "Chiangrai United",
+      "away": "Rasisalai United",
+      "market": "Over 1.5 Yes",
+      "odd": 1.4
+    },
+    {
+      "date": "2026-12-19",
+      "comp": "Super League",
+      "home": "Fortune Sacco",
+      "away": "Equity",
+      "market": "Over 1.5 Yes",
+      "odd": 1.29
+    },
+    {
+      "date": "2026-12-19",
+      "comp": "Bundesliga",
+      "home": "Leverkusen",
+      "away": "Eintracht Fr",
+      "market": "Double Chance DC 1X",
+      "odd": 1.27
+    },
+    {
+      "date": "2026-12-19",
+      "comp": "V-League 2",
+      "home": "Hung Yen FC",
+      "away": "Ho Chi Minh City FC",
+      "market": "Double Chance DC 1X",
+      "odd": 1.35
+    },
+    {
+      "date": "2026-12-19",
+      "comp": "Thai League 1",
+      "home": "Chiangrai United",
+      "away": "Rasisalai United",
+      "market": "Double Chance DC 1X",
+      "odd": 1.34
+    },
+    {
+      "date": "2026-12-19",
+      "comp": "Championship",
+      "home": "Swansea",
+      "away": "Preston",
+      "market": "Double Chance DC 1X",
+      "odd": 1.32
     }
   ],
   "league_stats": {
