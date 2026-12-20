@@ -7993,6 +7993,78 @@
       "away": "Preston",
       "market": "Double Chance DC 1X",
       "odd": 1.32
+    },
+    {
+      "date": "2026-12-20",
+      "comp": "Premier League",
+      "home": "Arsenal",
+      "away": "Man Utd",
+      "market": "Over 1.5 Yes",
+      "odd": 1.21
+    },
+    {
+      "date": "2026-12-20",
+      "comp": "Serie A",
+      "home": "Atalanta BC",
+      "away": "Napoli",
+      "market": "Over 1.5 Yes",
+      "odd": 1.35
+    },
+    {
+      "date": "2026-12-20",
+      "comp": "Thai League 1",
+      "home": "Buriram United",
+      "away": "Lamphun Warriors FC",
+      "market": "Over 1.5 Yes",
+      "odd": 1.26
+    },
+    {
+      "date": "2026-12-20",
+      "comp": "1st Division",
+      "home": "AEK Larnaca",
+      "away": "Nea Salamina",
+      "market": "Over 1.5 Yes",
+      "odd": 1.31
+    },
+    {
+      "date": "2026-12-20",
+      "comp": "Premier League",
+      "home": "Kakamega Homeboyz",
+      "away": "Nairobi United FC",
+      "market": "Over 1.5 Yes",
+      "odd": 1.36
+    },
+    {
+      "date": "2026-12-20",
+      "comp": "Premier League",
+      "home": "Kakamega Homeboyz",
+      "away": "Nairobi United FC",
+      "market": "Double Chance DC 1X",
+      "odd": 1.32
+    },
+    {
+      "date": "2026-12-20",
+      "comp": "Thai League 1",
+      "home": "Buriram United",
+      "away": "Lamphun Warriors FC",
+      "market": "Double Chance DC 1X",
+      "odd": 1.28
+    },
+    {
+      "date": "2026-12-20",
+      "comp": "Coupe de France",
+      "home": "Riviera FC",
+      "away": "Monaco",
+      "market": "Double Chance DC 1X",
+      "odd": 1.33
+    },
+    {
+      "date": "2026-12-20",
+      "comp": "First Division",
+      "home": "Forte Virtus FC",
+      "away": "AL Jazira AL Hamra",
+      "market": "Double Chance DC 1X",
+      "odd": 1.24
     }
   ],
   "league_stats": {
