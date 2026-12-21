@@ -8065,6 +8065,78 @@
       "away": "AL Jazira AL Hamra",
       "market": "Double Chance DC 1X",
       "odd": 1.24
+    },
+    {
+      "date": "2026-12-21",
+      "comp": "Premier League",
+      "home": "Tusker",
+      "away": "3K FC",
+      "market": "Over 1.5 Yes",
+      "odd": 1.41
+    },
+    {
+      "date": "2026-12-21",
+      "comp": "1st Division",
+      "home": "Olympiakos Nicosia",
+      "away": "Pafos",
+      "market": "Over 1.5 Yes",
+      "odd": 1.35
+    },
+    {
+      "date": "2026-12-21",
+      "comp": "V-League 1",
+      "home": "Bac Ninh",
+      "away": "Thanh Hoa FC",
+      "market": "Over 1.5 Yes",
+      "odd": 1.23
+    },
+    {
+      "date": "2026-12-21",
+      "comp": "Premier League",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "market": "Over 1.5 Yes",
+      "odd": 1.31
+    },
+    {
+      "date": "2026-12-21",
+      "comp": "Premier League",
+      "home": "Safa",
+      "away": "Qarabag FK",
+      "market": "Over 1.5 Yes",
+      "odd": 1.42
+    },
+    {
+      "date": "2026-12-21",
+      "comp": "Premier League",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "market": "Double Chance DC 1X",
+      "odd": 1.4
+    },
+    {
+      "date": "2026-12-21",
+      "comp": "Super League",
+      "home": "Naivas",
+      "away": "Spitfire FC",
+      "market": "Double Chance DC 1X",
+      "odd": 1.39
+    },
+    {
+      "date": "2026-12-21",
+      "comp": "Superliga",
+      "home": "CS Universitatea Craiova",
+      "away": "ASC Otelul Galati",
+      "market": "Double Chance DC 1X",
+      "odd": 1.31
+    },
+    {
+      "date": "2026-12-21",
+      "comp": "V-League 1",
+      "home": "Bac Ninh",
+      "away": "Thanh Hoa FC",
+      "market": "Double Chance DC 1X",
+      "odd": 1.31
     }
   ],
   "league_stats": {
