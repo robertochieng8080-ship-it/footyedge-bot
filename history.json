@@ -8137,6 +8137,78 @@
       "away": "Thanh Hoa FC",
       "market": "Double Chance DC 1X",
       "odd": 1.31
+    },
+    {
+      "date": "2026-12-22",
+      "comp": "Premier League",
+      "home": "National Bank Egypt",
+      "away": "El Qanah FC",
+      "market": "Over 1.5 Yes",
+      "odd": 1.24
+    },
+    {
+      "date": "2026-12-22",
+      "comp": "Turkiye Kupasi",
+      "home": "Kasimpasa Istanbul",
+      "away": "Malatya Yesilyurt Spor Kulubu",
+      "market": "Over 1.5 Yes",
+      "odd": 1.28
+    },
+    {
+      "date": "2026-12-22",
+      "comp": "EFL Trophy",
+      "home": "Wycombe",
+      "away": "ARSENAL RESERVE",
+      "market": "Over 1.5 Yes",
+      "odd": 1.39
+    },
+    {
+      "date": "2026-12-22",
+      "comp": "Premier League",
+      "home": "Asyut Petroleum",
+      "away": "Enppi Club",
+      "market": "Over 1.5 Yes",
+      "odd": 1.27
+    },
+    {
+      "date": "2026-12-22",
+      "comp": "EFL Trophy",
+      "home": "Barnet",
+      "away": "Leicester",
+      "market": "Over 1.5 Yes",
+      "odd": 1.24
+    },
+    {
+      "date": "2026-12-22",
+      "comp": "League One",
+      "home": "Mansfield",
+      "away": "Leyton Orient",
+      "market": "Double Chance DC 1X",
+      "odd": 1.43
+    },
+    {
+      "date": "2026-12-22",
+      "comp": "SRL International Friendlies",
+      "home": "Japan SRL",
+      "away": "Germany SRL",
+      "market": "Double Chance DC 1X",
+      "odd": 1.47
+    },
+    {
+      "date": "2026-12-22",
+      "comp": "V-League 1",
+      "home": "Ninh Binh FC",
+      "away": "The Cong-Viettel FC",
+      "market": "Double Chance DC 1X",
+      "odd": 1.36
+    },
+    {
+      "date": "2026-12-22",
+      "comp": "Omani League",
+      "home": "AL Musannah SC",
+      "away": "Al Seeb",
+      "market": "Double Chance DC 1X",
+      "odd": 1.44
     }
   ],
   "league_stats": {
