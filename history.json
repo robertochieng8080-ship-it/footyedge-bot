@@ -8209,6 +8209,78 @@
       "away": "Al Seeb",
       "market": "Double Chance DC 1X",
       "odd": 1.44
+    },
+    {
+      "date": "2026-12-23",
+      "comp": "Super League",
+      "home": "Johor Darul Ta'zim",
+      "away": "Selangor FC",
+      "market": "Over 1.5 Yes",
+      "odd": 1.42
+    },
+    {
+      "date": "2026-12-23",
+      "comp": "Thai League 1",
+      "home": "Uthai Thani FC",
+      "away": "Buriram United",
+      "market": "Over 1.5 Yes",
+      "odd": 1.35
+    },
+    {
+      "date": "2026-12-23",
+      "comp": "Premier League",
+      "home": "AL Hilal",
+      "away": "Gicumbi",
+      "market": "Over 1.5 Yes",
+      "odd": 1.32
+    },
+    {
+      "date": "2026-12-23",
+      "comp": "Turkiye Kupasi",
+      "home": "Erzurumspor",
+      "away": "Antalyaspor",
+      "market": "Over 1.5 Yes",
+      "odd": 1.43
+    },
+    {
+      "date": "2026-12-23",
+      "comp": "Premier League",
+      "home": "Zamalek SC",
+      "away": "El Gaish",
+      "market": "Over 1.5 Yes",
+      "odd": 1.28
+    },
+    {
+      "date": "2026-12-23",
+      "comp": "Premier League",
+      "home": "Zamalek SC",
+      "away": "El Gaish",
+      "market": "Double Chance DC 1X",
+      "odd": 1.41
+    },
+    {
+      "date": "2026-12-23",
+      "comp": "Premier League",
+      "home": "Al Masry Club",
+      "away": "El Gouna",
+      "market": "Double Chance DC 1X",
+      "odd": 1.24
+    },
+    {
+      "date": "2026-12-23",
+      "comp": "Premier League",
+      "home": "Smouha SC",
+      "away": "Pyramids FC",
+      "market": "Double Chance DC 1X",
+      "odd": 1.32
+    },
+    {
+      "date": "2026-12-23",
+      "comp": "Jordan League",
+      "home": "Al Hussein Irbid",
+      "away": "Shabab AL Ordun",
+      "market": "Double Chance DC 1X",
+      "odd": 1.41
     }
   ],
   "league_stats": {
