@@ -8353,6 +8353,78 @@
       "away": "Serbia SRL",
       "market": "Double Chance DC 1X",
       "odd": 1.36
+    },
+    {
+      "date": "2026-12-25",
+      "comp": "SRL International Friendlies",
+      "home": "England SRL",
+      "away": "Netherlands SRL",
+      "market": "Over 1.5 Yes",
+      "odd": 1.35
+    },
+    {
+      "date": "2026-12-25",
+      "comp": "First Division",
+      "home": "AL Tadamun Buri",
+      "away": "Al-Shabbab",
+      "market": "Over 1.5 Yes",
+      "odd": 1.36
+    },
+    {
+      "date": "2026-12-25",
+      "comp": "Stars League",
+      "home": "Al Shorta",
+      "away": "Air Force Club",
+      "market": "Over 1.5 Yes",
+      "odd": 1.41
+    },
+    {
+      "date": "2026-12-25",
+      "comp": "2. Division A",
+      "home": "Dayrout",
+      "away": "El Terasanah",
+      "market": "Over 1.5 Yes",
+      "odd": 1.24
+    },
+    {
+      "date": "2026-12-25",
+      "comp": "SRL International Friendlies",
+      "home": "Georgia SRL",
+      "away": "Slovenia Srl",
+      "market": "Over 1.5 Yes",
+      "odd": 1.24
+    },
+    {
+      "date": "2026-12-25",
+      "comp": "SRL International Friendlies",
+      "home": "Montenegro Srl",
+      "away": "Azerbaijan Srl",
+      "market": "Double Chance DC 1X",
+      "odd": 1.28
+    },
+    {
+      "date": "2026-12-25",
+      "comp": "Liga Alef",
+      "home": "H. Migdal Haemeq",
+      "away": "MS Tira",
+      "market": "Double Chance DC 1X",
+      "odd": 1.41
+    },
+    {
+      "date": "2026-12-25",
+      "comp": "State Cup",
+      "home": "Ironi Modiin",
+      "away": "Hapoel Ramat Gan Givatayim FC",
+      "market": "Double Chance DC 1X",
+      "odd": 1.41
+    },
+    {
+      "date": "2026-12-25",
+      "comp": "2. Division A",
+      "home": "Dayrout",
+      "away": "El Terasanah",
+      "market": "Double Chance DC 1X",
+      "odd": 1.35
     }
   ],
   "league_stats": {
