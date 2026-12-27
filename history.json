@@ -8497,6 +8497,78 @@
       "away": "Leeds",
       "market": "Double Chance DC 1X",
       "odd": 1.37
+    },
+    {
+      "date": "2026-12-27",
+      "comp": "Premier League",
+      "home": "Al-Muharraq SC",
+      "away": "Al Hidd",
+      "market": "Over 1.5 Yes",
+      "odd": 1.36
+    },
+    {
+      "date": "2026-12-27",
+      "comp": "Ligue 1",
+      "home": "Africain",
+      "away": "Hammam-Lif",
+      "market": "Over 1.5 Yes",
+      "odd": 1.34
+    },
+    {
+      "date": "2026-12-27",
+      "comp": "Super League",
+      "home": "Mutondo Stars",
+      "away": "Zesco Utd.",
+      "market": "Over 1.5 Yes",
+      "odd": 1.3
+    },
+    {
+      "date": "2026-12-27",
+      "comp": "Premiership",
+      "home": "Hearts",
+      "away": "Hibernian FC",
+      "market": "Over 1.5 Yes",
+      "odd": 1.28
+    },
+    {
+      "date": "2026-12-27",
+      "comp": "Pro League",
+      "home": "RSC Anderlecht",
+      "away": "St. Truidense VV",
+      "market": "Over 1.5 Yes",
+      "odd": 1.42
+    },
+    {
+      "date": "2026-12-27",
+      "comp": "Thai League 1",
+      "home": "Ratchaburi",
+      "away": "Rasisalai United",
+      "market": "Double Chance DC 1X",
+      "odd": 1.25
+    },
+    {
+      "date": "2026-12-27",
+      "comp": "Pro League",
+      "home": "KAA Gent",
+      "away": "Royal Antwerp FC",
+      "market": "Double Chance DC 1X",
+      "odd": 1.42
+    },
+    {
+      "date": "2026-12-27",
+      "comp": "Ligue 1",
+      "home": "Africain",
+      "away": "Hammam-Lif",
+      "market": "Double Chance DC 1X",
+      "odd": 1.38
+    },
+    {
+      "date": "2026-12-27",
+      "comp": "Ligue 1",
+      "home": "Sfaxien",
+      "away": "Metlaoui",
+      "market": "Double Chance DC 1X",
+      "odd": 1.31
     }
   ],
   "league_stats": {
