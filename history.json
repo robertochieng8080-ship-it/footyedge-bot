@@ -8641,6 +8641,78 @@
       "away": "Abo Qair Semads",
       "market": "Double Chance DC 1X",
       "odd": 1.38
+    },
+    {
+      "date": "2026-12-29",
+      "comp": "Omani League",
+      "home": "AL Nasr SC",
+      "away": "Samail SC",
+      "market": "Over 1.5 Yes",
+      "odd": 1.29
+    },
+    {
+      "date": "2026-12-29",
+      "comp": "Championship",
+      "home": "Swansea",
+      "away": "QPR",
+      "market": "Over 1.5 Yes",
+      "odd": 1.35
+    },
+    {
+      "date": "2026-12-29",
+      "comp": "Premier League",
+      "home": "Wadi Degla SC",
+      "away": "Asyut Petroleum",
+      "market": "Over 1.5 Yes",
+      "odd": 1.33
+    },
+    {
+      "date": "2026-12-29",
+      "comp": "Championship",
+      "home": "Wrexham",
+      "away": "Blackburn",
+      "market": "Over 1.5 Yes",
+      "odd": 1.26
+    },
+    {
+      "date": "2026-12-29",
+      "comp": "League One",
+      "home": "Sheffield Wed",
+      "away": "Mansfield",
+      "market": "Over 1.5 Yes",
+      "odd": 1.41
+    },
+    {
+      "date": "2026-12-29",
+      "comp": "Championship",
+      "home": "Wrexham",
+      "away": "Blackburn",
+      "market": "Double Chance DC 1X",
+      "odd": 1.32
+    },
+    {
+      "date": "2026-12-29",
+      "comp": "Jordan League",
+      "home": "Al-Arabi",
+      "away": "Al Hussein Irbid",
+      "market": "Double Chance DC 1X",
+      "odd": 1.33
+    },
+    {
+      "date": "2026-12-29",
+      "comp": "League One",
+      "home": "Sheffield Wed",
+      "away": "Mansfield",
+      "market": "Double Chance DC 1X",
+      "odd": 1.26
+    },
+    {
+      "date": "2026-12-29",
+      "comp": "Ligue 2",
+      "home": "ASM Oran",
+      "away": "WA Tlemcen",
+      "market": "Double Chance DC 1X",
+      "odd": 1.34
     }
   ],
   "league_stats": {
