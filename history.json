@@ -8713,6 +8713,78 @@
       "away": "WA Tlemcen",
       "market": "Double Chance DC 1X",
       "odd": 1.34
+    },
+    {
+      "date": "2026-12-30",
+      "comp": "Premier League",
+      "home": "Maccabi Tel Aviv FC",
+      "away": "Hapoel Be`er Sheva FC",
+      "market": "Over 1.5 Yes",
+      "odd": 1.29
+    },
+    {
+      "date": "2026-12-30",
+      "comp": "Premiership",
+      "home": "Carrick Rangers",
+      "away": "Glentoran FC",
+      "market": "Over 1.5 Yes",
+      "odd": 1.24
+    },
+    {
+      "date": "2026-12-30",
+      "comp": "Premiership",
+      "home": "St Johnstone FC",
+      "away": "Hearts",
+      "market": "Over 1.5 Yes",
+      "odd": 1.21
+    },
+    {
+      "date": "2026-12-30",
+      "comp": "Cambodian Premier League",
+      "home": "Svay Rieng",
+      "away": "Phnom Penh",
+      "market": "Over 1.5 Yes",
+      "odd": 1.39
+    },
+    {
+      "date": "2026-12-30",
+      "comp": "Premier League",
+      "home": "Hapoel Haifa FC",
+      "away": "Maccabi Netanya FC",
+      "market": "Over 1.5 Yes",
+      "odd": 1.28
+    },
+    {
+      "date": "2026-12-30",
+      "comp": "SRL International Friendlies",
+      "home": "Canada SRL",
+      "away": "Honduras Srl",
+      "market": "Double Chance DC 1X",
+      "odd": 1.31
+    },
+    {
+      "date": "2026-12-30",
+      "comp": "Premier League",
+      "home": "Man Utd",
+      "away": "Sunderland",
+      "market": "Double Chance DC 1X",
+      "odd": 1.44
+    },
+    {
+      "date": "2026-12-30",
+      "comp": "Premier League",
+      "home": "Fulham",
+      "away": "Arsenal",
+      "market": "Double Chance DC 1X",
+      "odd": 1.44
+    },
+    {
+      "date": "2026-12-30",
+      "comp": "Premier League",
+      "home": "Ipswich",
+      "away": "Chelsea",
+      "market": "Double Chance DC 1X",
+      "odd": 1.38
     }
   ],
   "league_stats": {
