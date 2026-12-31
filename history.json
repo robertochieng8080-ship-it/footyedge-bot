@@ -8785,6 +8785,78 @@
       "away": "Chelsea",
       "market": "Double Chance DC 1X",
       "odd": 1.38
+    },
+    {
+      "date": "2026-12-31",
+      "comp": "SRL International Friendlies",
+      "home": "Germany SRL",
+      "away": "Greece Srl",
+      "market": "Over 1.5 Yes",
+      "odd": 1.29
+    },
+    {
+      "date": "2026-12-31",
+      "comp": "Premier League",
+      "home": "Bugesera FC",
+      "away": "Apr FC",
+      "market": "Over 1.5 Yes",
+      "odd": 1.41
+    },
+    {
+      "date": "2026-12-31",
+      "comp": "Cymru Premier",
+      "home": "Airbus UK Broughton",
+      "away": "Connah's Quay Nomads FC",
+      "market": "Over 1.5 Yes",
+      "odd": 1.24
+    },
+    {
+      "date": "2026-12-31",
+      "comp": "Liga Alef",
+      "home": "FC Jerusalem",
+      "away": "Shimshon Tel Aviv",
+      "market": "Over 1.5 Yes",
+      "odd": 1.25
+    },
+    {
+      "date": "2026-12-31",
+      "comp": "SRL International Friendlies",
+      "home": "United Arab Emirates Srl",
+      "away": "Vietnam Srl",
+      "market": "Over 1.5 Yes",
+      "odd": 1.43
+    },
+    {
+      "date": "2026-12-31",
+      "comp": "SRL International Friendlies",
+      "home": "United Arab Emirates Srl",
+      "away": "Vietnam Srl",
+      "market": "Double Chance DC 1X",
+      "odd": 1.41
+    },
+    {
+      "date": "2026-12-31",
+      "comp": "Cymru Premier",
+      "home": "Cardiff Metropolitan University FC",
+      "away": "Barry Town United FC",
+      "market": "Double Chance DC 1X",
+      "odd": 1.48
+    },
+    {
+      "date": "2026-12-31",
+      "comp": "Division 1",
+      "home": "Damac FC",
+      "away": "Al-Jabalain",
+      "market": "Double Chance DC 1X",
+      "odd": 1.37
+    },
+    {
+      "date": "2026-12-31",
+      "comp": "Jordan League",
+      "home": "Doqarah FC",
+      "away": "Ramtha",
+      "market": "Double Chance DC 1X",
+      "odd": 1.3
     }
   ],
   "league_stats": {
