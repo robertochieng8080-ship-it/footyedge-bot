@@ -8857,6 +8857,78 @@
       "away": "Ramtha",
       "market": "Double Chance DC 1X",
       "odd": 1.3
+    },
+    {
+      "date": "2027-01-01",
+      "comp": "Liga Alef",
+      "home": "FC Zeirey Tamra",
+      "away": "Maccabi Neve Shaanan Eldad",
+      "market": "Over 1.5 Yes",
+      "odd": 1.31
+    },
+    {
+      "date": "2027-01-01",
+      "comp": "Championship",
+      "home": "Middlesbrough",
+      "away": "Preston",
+      "market": "Over 1.5 Yes",
+      "odd": 1.35
+    },
+    {
+      "date": "2027-01-01",
+      "comp": "Championship",
+      "home": "Southampton",
+      "away": "Cardiff",
+      "market": "Over 1.5 Yes",
+      "odd": 1.32
+    },
+    {
+      "date": "2027-01-01",
+      "comp": "League One",
+      "home": "Reading",
+      "away": "MK Dons",
+      "market": "Over 1.5 Yes",
+      "odd": 1.37
+    },
+    {
+      "date": "2027-01-01",
+      "comp": "League One",
+      "home": "Barnsley",
+      "away": "Notts County",
+      "market": "Over 1.5 Yes",
+      "odd": 1.41
+    },
+    {
+      "date": "2027-01-01",
+      "comp": "League One",
+      "home": "Blackpool",
+      "away": "Doncaster",
+      "market": "Double Chance DC 1X",
+      "odd": 1.4
+    },
+    {
+      "date": "2027-01-01",
+      "comp": "League One",
+      "home": "Wigan",
+      "away": "Bradford City",
+      "market": "Double Chance DC 1X",
+      "odd": 1.33
+    },
+    {
+      "date": "2027-01-01",
+      "comp": "League One",
+      "home": "Wimbledon",
+      "away": "Peterborough",
+      "market": "Double Chance DC 1X",
+      "odd": 1.35
+    },
+    {
+      "date": "2027-01-01",
+      "comp": "National League",
+      "home": "Bnei Yehuda Tel Aviv FC",
+      "away": "Hapoel Acre FC",
+      "market": "Double Chance DC 1X",
+      "odd": 1.35
     }
   ],
   "league_stats": {
