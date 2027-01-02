@@ -8929,6 +8929,78 @@
       "away": "Hapoel Acre FC",
       "market": "Double Chance DC 1X",
       "odd": 1.35
+    },
+    {
+      "date": "2027-01-02",
+      "comp": "Premier League",
+      "home": "Arsenal",
+      "away": "Ipswich",
+      "market": "Over 1.5 Yes",
+      "odd": 1.37
+    },
+    {
+      "date": "2027-01-02",
+      "comp": "Premiership",
+      "home": "Coleraine FC",
+      "away": "Carrick Rangers",
+      "market": "Over 1.5 Yes",
+      "odd": 1.28
+    },
+    {
+      "date": "2027-01-02",
+      "comp": "Ligue 1",
+      "home": "Esperance Sportive de Tunis",
+      "away": "Bizertin",
+      "market": "Over 1.5 Yes",
+      "odd": 1.34
+    },
+    {
+      "date": "2027-01-02",
+      "comp": "League One",
+      "home": "Stockport County FC",
+      "away": "Burton",
+      "market": "Over 1.5 Yes",
+      "odd": 1.39
+    },
+    {
+      "date": "2027-01-02",
+      "comp": "Premier League",
+      "home": "Brighton",
+      "away": "Man Utd",
+      "market": "Over 1.5 Yes",
+      "odd": 1.42
+    },
+    {
+      "date": "2027-01-02",
+      "comp": "Serie A",
+      "home": "AS Roma",
+      "away": "Frosinone",
+      "market": "Double Chance DC 1X",
+      "odd": 1.29
+    },
+    {
+      "date": "2027-01-02",
+      "comp": "Premier League",
+      "home": "Brentford",
+      "away": "Crystal Palace",
+      "market": "Double Chance DC 1X",
+      "odd": 1.31
+    },
+    {
+      "date": "2027-01-02",
+      "comp": "Premier League",
+      "home": "Brighton",
+      "away": "Man Utd",
+      "market": "Double Chance DC 1X",
+      "odd": 1.43
+    },
+    {
+      "date": "2027-01-02",
+      "comp": "Vietnam Cup",
+      "home": "Bac Ninh",
+      "away": "Dai Hoc van Hien",
+      "market": "Double Chance DC 1X",
+      "odd": 1.27
     }
   ],
   "league_stats": {
